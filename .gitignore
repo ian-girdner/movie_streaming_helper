@@ -1,0 +1,25 @@
+# Virtual Environment - includes possible virtual environment names - add if you named differently
+movie_env/ 
+venv/ 
+env/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
